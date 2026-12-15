@@ -13,27 +13,27 @@ You can book me if you need help realizing a project or training your employees 
 - [Evolving Your Events Over Time](https://patchlevel.dev/blog/evolving-your-events-over-time) (4 months ago)
 - [Cutting Your Events the Right Way](https://patchlevel.dev/blog/cutting-your-events-the-right-way) (5 months ago)
 - [What is New in PHP Event Sourcing 3.20.0](https://patchlevel.dev/blog/what-is-new-in-php-event-sourcing-3-20) (5 months ago)
-- [What is New in PHP Event Sourcing 3.12 to 3.19](https://patchlevel.dev/blog/what-is-new-in-php-event-sourcing-3-12-to-3-19) (5 months ago)
+- [What is New in PHP Event Sourcing 3.12 to 3.19](https://patchlevel.dev/blog/what-is-new-in-php-event-sourcing-3-12-to-3-19) (6 months ago)
 
 ---
 
 #### 👷 Check out what I'm currently working on
 
-- [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience. (1 day ago)
-- [patchlevel/event-sourcing-phpstan-extension](https://github.com/patchlevel/event-sourcing-phpstan-extension) - phpstan extension for event-sourcing library. (2 days ago)
-- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) - This bundle provides web ui interfaces for the patchlevel/event-sourcing.  (3 days ago)
-- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience. (4 days ago)
-- [patchlevel/hydrator](https://github.com/patchlevel/hydrator) - This library enables seamless hydration of objects to arrays and back again. It’s optimized for both developer experience (DX) and performance. (4 days ago)
+- [patchlevel/event-sourcing-psalm-plugin](https://github.com/patchlevel/event-sourcing-psalm-plugin) - psalm plugin for patchlevel/event-sourcing (today)
+- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience. (today)
+- [patchlevel/hydrator](https://github.com/patchlevel/hydrator) - This library enables seamless hydration of objects to arrays and back again. It’s optimized for both developer experience (DX) and performance. (today)
+- [patchlevel/event-sourcing-bundle](https://github.com/patchlevel/event-sourcing-bundle) - An event sourcing bundle, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience. (today)
+- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) - This bundle provides web ui interfaces for the patchlevel/event-sourcing.  (today)
 
 ---
 
 #### 🔭 Latest releases I've contributed to
 
-- [patchlevel/event-sourcing-phpstan-extension](https://github.com/patchlevel/event-sourcing-phpstan-extension) ([1.4.1](https://github.com/patchlevel/event-sourcing-phpstan-extension/releases/tag/1.4.1), 2 days ago) - phpstan extension for event-sourcing library.
-- [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) ([3.23.2](https://github.com/patchlevel/event-sourcing/releases/tag/3.23.2), 3 days ago) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience.
-- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) ([1.1.0](https://github.com/patchlevel/event-sourcing-dashboard-bundle/releases/tag/1.1.0), 4 days ago) - This bundle provides web ui interfaces for the patchlevel/event-sourcing. 
-- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) ([1.6.0](https://github.com/patchlevel/laravel-event-sourcing/releases/tag/1.6.0), 4 days ago) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
-- [patchlevel/event-sourcing-phpunit](https://github.com/patchlevel/event-sourcing-phpunit) ([1.8.0](https://github.com/patchlevel/event-sourcing-phpunit/releases/tag/1.8.0), 4 days ago) - PHPUnit testing utilities for patchlevel/event-sourcing
+- [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) ([3.23.3](https://github.com/patchlevel/event-sourcing/releases/tag/3.23.3), today) - An event sourcing library, complete with all the essential features,  powered by the reliable Doctrine ecosystem and focused on developer experience.
+- [patchlevel/event-sourcing-phpstan-extension](https://github.com/patchlevel/event-sourcing-phpstan-extension) ([1.4.1](https://github.com/patchlevel/event-sourcing-phpstan-extension/releases/tag/1.4.1), 3 days ago) - phpstan extension for event-sourcing library.
+- [patchlevel/event-sourcing-dashboard-bundle](https://github.com/patchlevel/event-sourcing-dashboard-bundle) ([1.1.0](https://github.com/patchlevel/event-sourcing-dashboard-bundle/releases/tag/1.1.0), 5 days ago) - This bundle provides web ui interfaces for the patchlevel/event-sourcing. 
+- [patchlevel/laravel-event-sourcing](https://github.com/patchlevel/laravel-event-sourcing) ([1.6.0](https://github.com/patchlevel/laravel-event-sourcing/releases/tag/1.6.0), 5 days ago) - An event sourcing laravel package, complete with all the essential features, powered by the reliable Doctrine ecosystem and focused on developer experience.
+- [patchlevel/event-sourcing-phpunit](https://github.com/patchlevel/event-sourcing-phpunit) ([1.8.0](https://github.com/patchlevel/event-sourcing-phpunit/releases/tag/1.8.0), 5 days ago) - PHPUnit testing utilities for patchlevel/event-sourcing
 
 ---
 
